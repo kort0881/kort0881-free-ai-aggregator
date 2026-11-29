@@ -4863,5 +4863,10 @@
     "is_spam": false,
     "reason": "актуальный репозиторий с учебными материалами, не относится к перечисленным типам спама",
     "quality_score": 6
+  },
+  "2f0cb513e3f0576373f5ebd803c7350f": {
+    "is_spam": false,
+    "reason": "Legitimate Expo starter template, no spam indicators",
+    "quality_score": 7
   }
 }
