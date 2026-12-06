@@ -4868,5 +4868,15 @@
     "is_spam": false,
     "reason": "Legitimate Expo starter template, no spam indicators",
     "quality_score": 7
+  },
+  "22c65aaa32eb581f02d9b98e9682dfe4": {
+    "is_spam": false,
+    "reason": "Полезный Expo‑стартовый шаблон, актуален и не содержит вредоносных элементов",
+    "quality_score": 9
+  },
+  "b02f128f26de8226f3fabb13ea88c154": {
+    "is_spam": false,
+    "reason": "Valid machine learning tutorial repository, recent updates, no spam indicators",
+    "quality_score": 7
   }
 }
