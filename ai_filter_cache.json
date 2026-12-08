@@ -4878,5 +4878,10 @@
     "is_spam": false,
     "reason": "Valid machine learning tutorial repository, recent updates, no spam indicators",
     "quality_score": 7
+  },
+  "e6924f195862865de8c97c228ab7d9f1": {
+    "is_spam": false,
+    "reason": "Legitimate study guide for AWS Certified Data Engineer – Associate exam, recently updated, no spam indicators.",
+    "quality_score": 8
   }
 }
