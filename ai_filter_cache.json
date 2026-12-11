@@ -4883,5 +4883,10 @@
     "is_spam": false,
     "reason": "Legitimate study guide for AWS Certified Data Engineer – Associate exam, recently updated, no spam indicators.",
     "quality_score": 8
+  },
+  "f467bc40c8b57bde07b746c42b2056f5": {
+    "is_spam": false,
+    "reason": "Valid examples repository, recent activity, no spam indicators",
+    "quality_score": 8
   }
 }
