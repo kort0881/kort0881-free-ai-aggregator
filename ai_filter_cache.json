@@ -4888,5 +4888,10 @@
     "is_spam": false,
     "reason": "Valid examples repository, recent activity, no spam indicators",
     "quality_score": 8
+  },
+  "490bcdcc1b3b6a178da81a0f3c65f1f0": {
+    "is_spam": false,
+    "reason": "legitimate free sample of a technical book, recent update, no spam indicators",
+    "quality_score": 6
   }
 }
