@@ -4893,5 +4893,30 @@
     "is_spam": false,
     "reason": "legitimate free sample of a technical book, recent update, no spam indicators",
     "quality_score": 6
+  },
+  "9312ce243ca9719cde0c5e43faca1354": {
+    "is_spam": false,
+    "reason": "Не относится к мусору, активный проект с актуальными технологиями",
+    "quality_score": 7
+  },
+  "2ef140883ce9869f07859315fb3c9e62": {
+    "is_spam": false,
+    "reason": "Legitimate starter template",
+    "quality_score": 8
+  },
+  "286380eae57ba50f2bf7dcd0f5b4a59f": {
+    "is_spam": false,
+    "reason": "не является спамом",
+    "quality_score": 5
+  },
+  "dda5fd39c69d25323ee830a0c60207b6": {
+    "is_spam": false,
+    "reason": "Valid MEAN stack starter template, no spam indicators",
+    "quality_score": 7
+  },
+  "7803a6c99868bf40a8271e642a01f153": {
+    "is_spam": false,
+    "reason": "Legitimate MERN starter template",
+    "quality_score": 8
   }
 }
