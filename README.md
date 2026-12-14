@@ -2,16 +2,9 @@
 
 
 <!-- START_FREE -->
-## 🚀 FREE – свежие проекты
+## 🚀 FREE – новые проекты
 
-| # | Репозиторий | ⭐ Звёзд | Описание |
-|---|-------------|----------|----------|
-| 1 | [codigoai-dev/starter-project-mean](https://github.com/codigoai-dev/starter-project-mean) | 1 | Бесплатный шаблон и boilerplate MEAN‑стека: MongoDB, Express... |
-| 2 | [codigoai-dev/starter-project-mern](https://github.com/codigoai-dev/starter-project-mern) | 1 | Бесплатный шаблон и boilerplate MERN‑стека: MongoDB, Express... |
-| 3 | [codigoai-dev/starter-project-pern](https://github.com/codigoai-dev/starter-project-pern) | 1 | Бесплатный шаблон и boilerplate PERN‑стека: PostgreSQL, Expr... |
-| 4 | [codigoai-dev/starter-project-nextjs-postgres](https://github.com/codigoai-dev/starter-project-nextjs-postgres) | 1 | Бесплатный шаблон и boilerplate Next.js App Router + Postgre... |
-
-📦 **Архив всех проектов**: [links/free_links_filtered_20261213_015432.md](links/free_links_filtered_20261213_015432.md)
+_Новых проектов за последние 7 дней не найдено._
 
 
 <!-- END_FREE -->
@@ -95,16 +88,9 @@ text
 
 1. **Бейджи** – настроены под типовой репозиторий. При желании вы можете заменить ссылки на свои или убрать.
 2. **Маркеры `<!-- START_FREE -->
-## 🚀 FREE – свежие проекты
+## 🚀 FREE – новые проекты
 
-| # | Репозиторий | ⭐ Звёзд | Описание |
-|---|-------------|----------|----------|
-| 1 | [codigoai-dev/starter-project-mean](https://github.com/codigoai-dev/starter-project-mean) | 1 | Бесплатный шаблон и boilerplate MEAN‑стека: MongoDB, Express... |
-| 2 | [codigoai-dev/starter-project-mern](https://github.com/codigoai-dev/starter-project-mern) | 1 | Бесплатный шаблон и boilerplate MERN‑стека: MongoDB, Express... |
-| 3 | [codigoai-dev/starter-project-pern](https://github.com/codigoai-dev/starter-project-pern) | 1 | Бесплатный шаблон и boilerplate PERN‑стека: PostgreSQL, Expr... |
-| 4 | [codigoai-dev/starter-project-nextjs-postgres](https://github.com/codigoai-dev/starter-project-nextjs-postgres) | 1 | Бесплатный шаблон и boilerplate Next.js App Router + Postgre... |
-
-📦 **Архив всех проектов**: [links/free_links_filtered_20261213_015432.md](links/free_links_filtered_20261213_015432.md)
+_Новых проектов за последние 7 дней не найдено._
 
 
 <!-- END_FREE -->`** – именно их будет искать и заменять скрипт. В исходном шаблоне они пустые, после первого запуска внутри появятся таблицы.
