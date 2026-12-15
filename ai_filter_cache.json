@@ -4918,5 +4918,15 @@
     "is_spam": false,
     "reason": "Legitimate MERN starter template",
     "quality_score": 8
+  },
+  "7a9288d6b418a82b1d0b73ba808366f3": {
+    "is_spam": false,
+    "reason": "Legitimate educational PDF, recent updates, no suspicious content",
+    "quality_score": 7
+  },
+  "67d3baad8b8445955f0e3096ded4893b": {
+    "is_spam": false,
+    "reason": "Недавний репозиторий, не относится к перечисленным типам спама, содержит описание и файлы, но имеет мало звёзд и отсутствие лицензии",
+    "quality_score": 4
   }
 }
