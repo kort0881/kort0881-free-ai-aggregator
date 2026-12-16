@@ -4938,5 +4938,10 @@
     "is_spam": false,
     "reason": "educational Terraform tutorial repo, up-to-date, no spam indicators",
     "quality_score": 8
+  },
+  "d5a49379310d73ea191ecf5678d59197": {
+    "is_spam": false,
+    "reason": "Legitimate example repository, no spam indicators",
+    "quality_score": 7
   }
 }
