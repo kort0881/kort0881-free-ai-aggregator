@@ -4928,5 +4928,15 @@
     "is_spam": false,
     "reason": "Недавний репозиторий, не относится к перечисленным типам спама, содержит описание и файлы, но имеет мало звёзд и отсутствие лицензии",
     "quality_score": 4
+  },
+  "32326052d0f4ec10ef11968d200e4802": {
+    "is_spam": false,
+    "reason": "активный проект, актуальная дата, релевантный контент",
+    "quality_score": 5
+  },
+  "65dc373f46b9ab4deb03608c356ee978": {
+    "is_spam": false,
+    "reason": "educational Terraform tutorial repo, up-to-date, no spam indicators",
+    "quality_score": 8
   }
 }
