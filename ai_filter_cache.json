@@ -4943,5 +4943,10 @@
     "is_spam": false,
     "reason": "Legitimate example repository, no spam indicators",
     "quality_score": 7
+  },
+  "b5c5f5f7133596d3cb7890da30df82b9": {
+    "is_spam": false,
+    "reason": "активный образовательный проект, актуальная дата обновления, MIT лицензия, нет признаков спама",
+    "quality_score": 8
   }
 }
