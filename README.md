@@ -147,13 +147,21 @@ _Новых проектов за последние 7 дней не найде�
 <!-- END_WEB -->
 
 <!-- START_DEVOPS -->
-## 🚀 DEVOPS – свежие проекты
+## 🚀 DEVOPS – новые проекты
 
-| # | Репозиторий | ⭐ Звёзд | Описание |
-|---|-------------|----------|----------|
-| 1 | [balakumaranbala2112/dockerlearn](https://github.com/balakumaranbala2112/dockerlearn) | 1 | Визуальная обучающая платформа Docker с интерактивными диагр... |
-
-📦 **Архив всех проектов**: [links/devops_links_filtered_20261217_162137.md](links/devops_links_filtered_20261217_162137.md)
+_Новых проектов за последние 7 дней не найдено._
 
 
 <!-- END_DEVOPS -->
+
+<!-- START_WEB_TRENDING -->
+## 🔥 WEB_TRENDING – свежие Trending-проекты
+
+| # | Репозиторий | ⭐ Звёзд | 📈 зв/день | 🕐 Возраст | 🔄 Обновлён | Описание |
+|---|-------------|----------|-----------|-----------|------------|----------|
+| 1 | [Mohamed-Abdelmoneamm/Mohamed-Abdelmoneamm](https://github.com/Mohamed-Abdelmoneamm/Mohamed-Abdelmoneamm) | 3 | 0.75 | 4д | 2д назад | Мохамед Абдельмонеам • разработчик Vue.js в TechLa... |
+
+📦 **Архив всех проектов**: [links/web_trending_links_trending_20261218_160730.md](links/web_trending_links_trending_20261218_160730.md)
+
+
+<!-- END_WEB_TRENDING -->

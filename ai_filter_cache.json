@@ -4948,5 +4948,10 @@
     "is_spam": false,
     "reason": "активный образовательный проект, актуальная дата обновления, MIT лицензия, нет признаков спама",
     "quality_score": 8
+  },
+  "b63e344d102944b166ee2feb6b309921": {
+    "is_spam": false,
+    "reason": "young active repository with recent updates and growing interest, no spam indicators",
+    "quality_score": 7
   }
 }
