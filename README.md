@@ -155,13 +155,9 @@ _Новых проектов за последние 7 дней не найде�
 <!-- END_DEVOPS -->
 
 <!-- START_WEB_TRENDING -->
-## 🔥 WEB_TRENDING – свежие Trending-проекты
+## 🚀 WEB_TRENDING – новые проекты
 
-| # | Репозиторий | ⭐ Звёзд | 📈 зв/день | 🕐 Возраст | 🔄 Обновлён | Описание |
-|---|-------------|----------|-----------|-----------|------------|----------|
-| 1 | [Mohamed-Abdelmoneamm/Mohamed-Abdelmoneamm](https://github.com/Mohamed-Abdelmoneamm/Mohamed-Abdelmoneamm) | 3 | 0.75 | 4д | 2д назад | Мохамед Абдельмонеам • разработчик Vue.js в TechLa... |
-
-📦 **Архив всех проектов**: [links/web_trending_links_trending_20261218_160730.md](links/web_trending_links_trending_20261218_160730.md)
+_Новых проектов за последние 7 дней не найдено._
 
 
 <!-- END_WEB_TRENDING -->
