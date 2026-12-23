@@ -4953,5 +4953,10 @@
     "is_spam": false,
     "reason": "young active repository with recent updates and growing interest, no spam indicators",
     "quality_score": 7
+  },
+  "1cef2867c2b86540916ad0d9db11b43b": {
+    "is_spam": false,
+    "reason": "Legitimate demo repo, no spam indicators",
+    "quality_score": 3
   }
 }
