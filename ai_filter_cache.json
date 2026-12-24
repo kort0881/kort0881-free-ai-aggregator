@@ -4958,5 +4958,10 @@
     "is_spam": false,
     "reason": "Legitimate demo repo, no spam indicators",
     "quality_score": 3
+  },
+  "c578b127417e83abf0483828939f090e": {
+    "is_spam": false,
+    "reason": "не относится к мусору, но имеет низкую популярность и небольшую активность",
+    "quality_score": 4
   }
 }
