@@ -4963,5 +4963,20 @@
     "is_spam": false,
     "reason": "не относится к мусору, но имеет низкую популярность и небольшую активность",
     "quality_score": 4
+  },
+  "2753f3a6886e50b304d2bc766b051195": {
+    "is_spam": false,
+    "reason": "не относится к мусору, актуальный репозиторий с кодом, лицензией MIT и недавними обновлениями",
+    "quality_score": 5
+  },
+  "f4c72eb4e1024c7ff0c9d40d6b3b1a70": {
+    "is_spam": false,
+    "reason": "Deprecated tutorial, not spam",
+    "quality_score": 4
+  },
+  "8441c06e990258dc213834f6952e1e60": {
+    "is_spam": true,
+    "reason": "устаревший (>3 лет)",
+    "quality_score": 2
   }
 }
