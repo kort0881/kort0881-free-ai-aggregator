@@ -4978,5 +4978,15 @@
     "is_spam": true,
     "reason": "устаревший (>3 лет)",
     "quality_score": 2
+  },
+  "cfa2d7727937762bb39e6dd6722dfe7e": {
+    "is_spam": false,
+    "reason": "Не относится к мусору, актуальный учебный материал, активные обновления",
+    "quality_score": 7
+  },
+  "2abcf9a746c8f2e2fcf5241e997fca5c": {
+    "is_spam": false,
+    "reason": "legitimate educational repository, recent and relevant",
+    "quality_score": 6
   }
 }
