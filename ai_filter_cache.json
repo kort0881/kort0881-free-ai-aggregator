@@ -4988,5 +4988,10 @@
     "is_spam": false,
     "reason": "legitimate educational repository, recent and relevant",
     "quality_score": 6
+  },
+  "da2e170cdf4738e7fce5a6d4969d9d9a": {
+    "is_spam": false,
+    "reason": "Не относится к перечисленным типам мусора, актуальное содержание, обучающий материал",
+    "quality_score": 7
   }
 }
