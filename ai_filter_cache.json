@@ -5003,5 +5003,10 @@
     "is_spam": false,
     "reason": "не относится к спаму, актуальный репозиторий с полезным контентом",
     "quality_score": 4
+  },
+  "8e55928a9c4288b4d82d6eb3bb5969f0": {
+    "is_spam": false,
+    "reason": "Legitimate deep learning tutorial repository",
+    "quality_score": 7
   }
 }
