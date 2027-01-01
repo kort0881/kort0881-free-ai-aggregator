@@ -5008,5 +5008,25 @@
     "is_spam": false,
     "reason": "Legitimate deep learning tutorial repository",
     "quality_score": 7
+  },
+  "0996811ba91a0f691122d420712988e7": {
+    "is_spam": false,
+    "reason": "Активный репозиторий, недавнее обновление, нет признаков спама",
+    "quality_score": 4
+  },
+  "d278b2cc4969876ef11d9e2c90736d98": {
+    "is_spam": false,
+    "reason": "legitimate educational repository, recent updates, not spam",
+    "quality_score": 5
+  },
+  "20296aa57424f5f23c824f36c66d7e4f": {
+    "is_spam": false,
+    "reason": "не относится к спаму",
+    "quality_score": 7
+  },
+  "1cc7d657c9d1fb42315e4800af08b30b": {
+    "is_spam": false,
+    "reason": "Не относится к мусору, актуальный учебный репозиторий",
+    "quality_score": 4
   }
 }

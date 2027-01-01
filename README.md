@@ -2,9 +2,14 @@
 
 
 <!-- START_FREE -->
-## 🚀 FREE – новые проекты
+## 🚀 FREE – свежие проекты
 
-_Новых проектов за последние 7 дней не найдено._
+| # | Репозиторий | ⭐ Звёзд | Описание |
+|---|-------------|----------|----------|
+| 1 | [HussamElkhawad/power-bi-visuals-guide](https://github.com/HussamElkhawad/power-bi-visuals-guide) | 1 | 40 бесплатных визуализаций Power BI, объясненных с рабочими ... |
+| 2 | [codesiddhant/animated-3d-character-maker](https://github.com/codesiddhant/animated-3d-character-maker) | 3 | Изображение в анимированного 3D‑персонажа: раскрашенный, риг... |
+
+📦 **Архив всех проектов**: [links/free_links_filtered_20270101_175959.md](links/free_links_filtered_20270101_175959.md)
 
 
 <!-- END_FREE -->
@@ -88,9 +93,14 @@ text
 
 1. **Бейджи** – настроены под типовой репозиторий. При желании вы можете заменить ссылки на свои или убрать.
 2. **Маркеры `<!-- START_FREE -->
-## 🚀 FREE – новые проекты
+## 🚀 FREE – свежие проекты
 
-_Новых проектов за последние 7 дней не найдено._
+| # | Репозиторий | ⭐ Звёзд | Описание |
+|---|-------------|----------|----------|
+| 1 | [HussamElkhawad/power-bi-visuals-guide](https://github.com/HussamElkhawad/power-bi-visuals-guide) | 1 | 40 бесплатных визуализаций Power BI, объясненных с рабочими ... |
+| 2 | [codesiddhant/animated-3d-character-maker](https://github.com/codesiddhant/animated-3d-character-maker) | 3 | Изображение в анимированного 3D‑персонажа: раскрашенный, риг... |
+
+📦 **Архив всех проектов**: [links/free_links_filtered_20270101_175959.md](links/free_links_filtered_20270101_175959.md)
 
 
 <!-- END_FREE -->`** – именно их будет искать и заменять скрипт. В исходном шаблоне они пустые, после первого запуска внутри появятся таблицы.
@@ -110,9 +120,13 @@ _Новых проектов за последние 7 дней не найде�
 
 
 <!-- START_FREE_TRENDING -->
-## 🚀 FREE_TRENDING – новые проекты
+## 🔥 FREE_TRENDING – свежие Trending-проекты
 
-_Новых проектов за последние 7 дней не найдено._
+| # | Репозиторий | ⭐ Звёзд | 📈 зв/день | 🕐 Возраст | 🔄 Обновлён | Описание |
+|---|-------------|----------|-----------|-----------|------------|----------|
+| 1 | [codesiddhant/animated-3d-character-maker](https://github.com/codesiddhant/animated-3d-character-maker) | 3 | 0.429 | 7д | 0д назад | Изображение в анимированного 3D‑персонажа: раскраш... |
+
+📦 **Архив всех проектов**: [links/free_trending_links_trending_20270101_175959.md](links/free_trending_links_trending_20270101_175959.md)
 
 
 <!-- END_FREE_TRENDING -->
