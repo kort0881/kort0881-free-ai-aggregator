@@ -2,14 +2,9 @@
 
 
 <!-- START_FREE -->
-## 🚀 FREE – свежие проекты
+## 🚀 FREE – новые проекты
 
-| # | Репозиторий | ⭐ Звёзд | Описание |
-|---|-------------|----------|----------|
-| 1 | [HussamElkhawad/power-bi-visuals-guide](https://github.com/HussamElkhawad/power-bi-visuals-guide) | 1 | 40 бесплатных визуализаций Power BI, объясненных с рабочими ... |
-| 2 | [codesiddhant/animated-3d-character-maker](https://github.com/codesiddhant/animated-3d-character-maker) | 3 | Изображение в анимированного 3D‑персонажа: раскрашенный, риг... |
-
-📦 **Архив всех проектов**: [links/free_links_filtered_20270101_175959.md](links/free_links_filtered_20270101_175959.md)
+_Новых проектов за последние 7 дней не найдено._
 
 
 <!-- END_FREE -->
@@ -93,14 +88,9 @@ text
 
 1. **Бейджи** – настроены под типовой репозиторий. При желании вы можете заменить ссылки на свои или убрать.
 2. **Маркеры `<!-- START_FREE -->
-## 🚀 FREE – свежие проекты
+## 🚀 FREE – новые проекты
 
-| # | Репозиторий | ⭐ Звёзд | Описание |
-|---|-------------|----------|----------|
-| 1 | [HussamElkhawad/power-bi-visuals-guide](https://github.com/HussamElkhawad/power-bi-visuals-guide) | 1 | 40 бесплатных визуализаций Power BI, объясненных с рабочими ... |
-| 2 | [codesiddhant/animated-3d-character-maker](https://github.com/codesiddhant/animated-3d-character-maker) | 3 | Изображение в анимированного 3D‑персонажа: раскрашенный, риг... |
-
-📦 **Архив всех проектов**: [links/free_links_filtered_20270101_175959.md](links/free_links_filtered_20270101_175959.md)
+_Новых проектов за последние 7 дней не найдено._
 
 
 <!-- END_FREE -->`** – именно их будет искать и заменять скрипт. В исходном шаблоне они пустые, после первого запуска внутри появятся таблицы.
